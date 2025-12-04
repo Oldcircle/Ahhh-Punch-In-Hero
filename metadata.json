@@ -1,0 +1,7 @@
+{
+  "name": "Ahhh! Punch-In Hero",
+  "description": "A stress-relief game where you must scream to punch in for work. Powered by your voice and Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
